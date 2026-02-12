@@ -1,0 +1,194 @@
+2026-02-10 17:10:15 DEBUG BaseClass:32 - ========== Appium Configuration Started ==========
+2026-02-10 17:10:15 DEBUG BaseClass:35 - Setting UiAutomator2Options
+2026-02-10 17:10:15 DEBUG BaseClass:38 - Setting systemPort: 8201
+2026-02-10 17:10:15 DEBUG BaseClass:41 - Setting deviceName: emulator-5554
+2026-02-10 17:10:15 DEBUG BaseClass:44 - Setting application path
+2026-02-10 17:10:15 DEBUG BaseClass:49 - Initializing AndroidDriver
+2026-02-10 17:11:10 DEBUG BaseClass:55 - Setting implicit wait
+2026-02-10 17:11:10 DEBUG BaseClass:58 - AndroidDriver initialized successfully
+2026-02-10 17:11:10 DEBUG BaseClass:73 - ========== Appium Configuration Completed ==========
+2026-02-10 17:11:10 DEBUG LaunchApp:18 - ========== LaunchApp Test Started ==========
+2026-02-10 17:11:10 DEBUG LaunchApp:21 - Initializing HomePage object
+2026-02-10 17:11:11 DEBUG LaunchApp:24 - Verifying Home Page
+2026-02-10 17:11:15 DEBUG LaunchApp:26 - Home Page verification result: Enter name here
+2026-02-10 17:11:15 DEBUG LaunchApp:31 - Assertion Passed: Home page launched successfully
+2026-02-10 17:11:15 DEBUG LaunchApp:42 - ========== LaunchApp Test Completed ==========
+2026-02-10 17:11:15 DEBUG BaseClass:78 - ========== Tear Down Started ==========
+2026-02-10 17:11:15 DEBUG BaseClass:82 - Quitting AndroidDriver
+2026-02-10 17:11:18 DEBUG BaseClass:89 - ========== Tear Down Completed ==========
+2026-02-10 17:11:18 DEBUG BaseClass:32 - ========== Appium Configuration Started ==========
+2026-02-10 17:11:18 DEBUG BaseClass:35 - Setting UiAutomator2Options
+2026-02-10 17:11:18 DEBUG BaseClass:38 - Setting systemPort: 8201
+2026-02-10 17:11:18 DEBUG BaseClass:41 - Setting deviceName: emulator-5554
+2026-02-10 17:11:18 DEBUG BaseClass:44 - Setting application path
+2026-02-10 17:11:18 DEBUG BaseClass:49 - Initializing AndroidDriver
+2026-02-10 17:11:47 DEBUG BaseClass:55 - Setting implicit wait
+2026-02-10 17:11:47 DEBUG BaseClass:58 - AndroidDriver initialized successfully
+2026-02-10 17:11:47 DEBUG BaseClass:73 - ========== Appium Configuration Completed ==========
+2026-02-10 17:11:47 DEBUG LetsShop:20 - ========== LetsShop Test Started ==========
+2026-02-10 17:11:47 DEBUG LetsShop:23 - Initializing HomePage
+2026-02-10 17:11:47 DEBUG LetsShop:26 - Entering name on Home Page
+2026-02-10 17:11:52 DEBUG LetsShop:29 - Clicking on 'Let's Shop' button
+2026-02-10 17:11:54 DEBUG LetsShop:32 - Initializing ProductPage
+2026-02-10 17:11:54 DEBUG LetsShop:35 - Fetching Product Page title
+2026-02-10 17:11:57 DEBUG LetsShop:37 - Product Page title received: Products
+2026-02-10 17:11:57 DEBUG LetsShop:42 - Assertion Passed: Product page launched successfully
+2026-02-10 17:11:57 DEBUG LetsShop:53 - ========== LetsShop Test Completed ==========
+2026-02-10 17:11:57 DEBUG BaseClass:78 - ========== Tear Down Started ==========
+2026-02-10 17:11:57 DEBUG BaseClass:82 - Quitting AndroidDriver
+2026-02-10 17:11:59 DEBUG BaseClass:89 - ========== Tear Down Completed ==========
+2026-02-10 17:11:59 DEBUG BaseClass:32 - ========== Appium Configuration Started ==========
+2026-02-10 17:11:59 DEBUG BaseClass:35 - Setting UiAutomator2Options
+2026-02-10 17:11:59 DEBUG BaseClass:38 - Setting systemPort: 8201
+2026-02-10 17:11:59 DEBUG BaseClass:41 - Setting deviceName: emulator-5554
+2026-02-10 17:11:59 DEBUG BaseClass:44 - Setting application path
+2026-02-10 17:11:59 DEBUG BaseClass:49 - Initializing AndroidDriver
+2026-02-10 17:12:16 DEBUG BaseClass:55 - Setting implicit wait
+2026-02-10 17:12:16 DEBUG BaseClass:58 - AndroidDriver initialized successfully
+2026-02-10 17:12:16 DEBUG BaseClass:73 - ========== Appium Configuration Completed ==========
+2026-02-10 17:12:16 DEBUG CompletePurchase:24 - ========== completePurchaseTest Started ==========
+2026-02-10 17:12:16 DEBUG CompletePurchase:27 - Initializing HomePage
+2026-02-10 17:12:16 DEBUG CompletePurchase:30 - Entering user name
+2026-02-10 17:12:21 DEBUG CompletePurchase:33 - Clicking on 'Let's Shop' button
+2026-02-10 17:12:22 DEBUG CompletePurchase:36 - Initializing ProductPage
+2026-02-10 17:12:22 DEBUG CompletePurchase:39 - Scrolling to product: Jordan 6 Rings
+2026-02-10 17:12:33 DEBUG CompletePurchase:42 - Adding product to cart
+2026-02-10 17:12:34 DEBUG CompletePurchase:45 - Navigating to Cart page
+2026-02-10 17:12:34 DEBUG CompletePurchase:48 - Initializing CartPage
+2026-02-10 17:12:34 DEBUG CompletePurchase:51 - Clicking Terms & Conditions checkbox
+2026-02-10 17:12:36 DEBUG CompletePurchase:54 - Clicking on 'Visit to Web' button
+2026-02-10 17:12:37 DEBUG CompletePurchase:57 - Waiting for WebView to load
+2026-02-10 17:13:07 DEBUG CompletePurchase:60 - Initializing FinalPurchasePage
+2026-02-10 17:13:07 DEBUG CompletePurchase:63 - Fetching available contexts
+2026-02-10 17:13:10 DEBUG CompletePurchase:67 - Available context: NATIVE_APP
+2026-02-10 17:13:10 DEBUG CompletePurchase:67 - Available context: WEBVIEW_com.androidsample.generalstore
+2026-02-10 17:13:10 DEBUG CompletePurchase:72 - Switching to WEBVIEW
+2026-02-10 17:13:16 DEBUG CompletePurchase:74 - Successfully switched to WEBVIEW
+2026-02-10 17:13:16 DEBUG CompletePurchase:80 - Entering text in WebView
+2026-02-10 17:13:18 DEBUG CompletePurchase:83 - Pressing Back button
+2026-02-10 17:13:20 DEBUG CompletePurchase:88 - Switching back to NATIVE_APP
+2026-02-10 17:13:22 DEBUG CompletePurchase:90 - Successfully switched back to NATIVE_APP
+2026-02-10 17:13:22 DEBUG CompletePurchase:101 - ========== completePurchaseTest Completed ==========
+2026-02-10 17:13:22 DEBUG BaseClass:78 - ========== Tear Down Started ==========
+2026-02-10 17:13:22 DEBUG BaseClass:82 - Quitting AndroidDriver
+2026-02-10 17:13:24 DEBUG BaseClass:89 - ========== Tear Down Completed ==========
+2026-02-10 17:13:24 DEBUG BaseClass:32 - ========== Appium Configuration Started ==========
+2026-02-10 17:13:24 DEBUG BaseClass:35 - Setting UiAutomator2Options
+2026-02-10 17:13:24 DEBUG BaseClass:38 - Setting systemPort: 8201
+2026-02-10 17:13:24 DEBUG BaseClass:41 - Setting deviceName: emulator-5554
+2026-02-10 17:13:24 DEBUG BaseClass:44 - Setting application path
+2026-02-10 17:13:24 DEBUG BaseClass:49 - Initializing AndroidDriver
+2026-02-10 17:13:33 DEBUG BaseClass:55 - Setting implicit wait
+2026-02-10 17:13:33 DEBUG BaseClass:58 - AndroidDriver initialized successfully
+2026-02-10 17:13:33 DEBUG BaseClass:73 - ========== Appium Configuration Completed ==========
+2026-02-10 17:13:34 DEBUG AddToCart:21 - ========== addToCartTest Started ==========
+2026-02-10 17:13:34 DEBUG AddToCart:24 - Initializing HomePage
+2026-02-10 17:13:34 DEBUG AddToCart:27 - Selecting country from dropdown
+2026-02-10 17:13:38 DEBUG AddToCart:30 - Scrolling and selecting country: Bahamas
+2026-02-10 17:13:44 DEBUG AddToCart:33 - Entering user name
+2026-02-10 17:13:45 DEBUG AddToCart:36 - Clicking on 'Let's Shop' button
+2026-02-10 17:13:45 DEBUG AddToCart:39 - Initializing ProductPage
+2026-02-10 17:13:45 DEBUG AddToCart:42 - Scrolling to product: Jordan 6 Rings
+2026-02-10 17:13:55 DEBUG AddToCart:45 - Clicking Add To Cart for product
+2026-02-10 17:13:55 DEBUG AddToCart:48 - Clicking View Cart
+2026-02-10 17:13:56 DEBUG AddToCart:51 - Initializing CartPage
+2026-02-10 17:13:56 DEBUG AddToCart:54 - Fetching product name from Cart page
+2026-02-10 17:13:58 DEBUG AddToCart:56 - Product name in Cart: Jordan 6 Rings
+2026-02-10 17:13:58 DEBUG AddToCart:61 - Assertion Passed: Correct product added to cart
+2026-02-10 17:13:58 DEBUG AddToCart:76 - ========== addToCartTest Completed ==========
+2026-02-10 17:13:58 DEBUG BaseClass:78 - ========== Tear Down Started ==========
+2026-02-10 17:13:58 DEBUG BaseClass:82 - Quitting AndroidDriver
+2026-02-10 17:14:00 DEBUG BaseClass:89 - ========== Tear Down Completed ==========
+2026-02-10 17:14:00 DEBUG BaseClass:32 - ========== Appium Configuration Started ==========
+2026-02-10 17:14:00 DEBUG BaseClass:35 - Setting UiAutomator2Options
+2026-02-10 17:14:00 DEBUG BaseClass:38 - Setting systemPort: 8201
+2026-02-10 17:14:00 DEBUG BaseClass:41 - Setting deviceName: emulator-5554
+2026-02-10 17:14:00 DEBUG BaseClass:44 - Setting application path
+2026-02-10 17:14:00 DEBUG BaseClass:49 - Initializing AndroidDriver
+2026-02-10 17:14:11 DEBUG BaseClass:55 - Setting implicit wait
+2026-02-10 17:14:11 DEBUG BaseClass:58 - AndroidDriver initialized successfully
+2026-02-10 17:14:11 DEBUG BaseClass:73 - ========== Appium Configuration Completed ==========
+2026-02-10 17:14:11 DEBUG TermsAndConditions:21 - ========== termsAndConditonTest Started ==========
+2026-02-10 17:14:11 DEBUG TermsAndConditions:24 - Initializing HomePage
+2026-02-10 17:14:11 DEBUG TermsAndConditions:27 - Entering user name
+2026-02-10 17:14:16 DEBUG TermsAndConditions:30 - Clicking on 'Let's Shop' button
+2026-02-10 17:14:17 DEBUG TermsAndConditions:33 - Initializing ProductPage
+2026-02-10 17:14:17 DEBUG TermsAndConditions:36 - Scrolling to product: Jordan 6 Rings
+2026-02-10 17:14:26 DEBUG TermsAndConditions:39 - Adding product to cart
+2026-02-10 17:14:27 DEBUG TermsAndConditions:42 - Navigating to Cart page
+2026-02-10 17:14:27 DEBUG TermsAndConditions:45 - Initializing CartPage
+2026-02-10 17:14:27 DEBUG TermsAndConditions:48 - Clicking Terms & Conditions checkbox
+2026-02-10 17:14:29 DEBUG TermsAndConditions:51 - Performing long click on Terms & Conditions button
+2026-02-10 17:14:31 DEBUG TermsAndConditions:54 - Fetching alert title
+2026-02-10 17:14:31 DEBUG TermsAndConditions:56 - Alert title displayed: Terms Of Conditions
+2026-02-10 17:14:31 DEBUG TermsAndConditions:61 - Assertion Passed: Terms & Conditions alert displayed correctly
+2026-02-10 17:14:31 DEBUG TermsAndConditions:76 - ========== termsAndConditonTest Completed ==========
+2026-02-10 17:14:31 DEBUG BaseClass:78 - ========== Tear Down Started ==========
+2026-02-10 17:14:31 DEBUG BaseClass:82 - Quitting AndroidDriver
+2026-02-10 17:14:33 DEBUG BaseClass:89 - ========== Tear Down Completed ==========
+2026-02-10 17:14:33 DEBUG BaseClass:32 - ========== Appium Configuration Started ==========
+2026-02-10 17:14:33 DEBUG BaseClass:35 - Setting UiAutomator2Options
+2026-02-10 17:14:33 DEBUG BaseClass:38 - Setting systemPort: 8201
+2026-02-10 17:14:33 DEBUG BaseClass:41 - Setting deviceName: emulator-5554
+2026-02-10 17:14:33 DEBUG BaseClass:44 - Setting application path
+2026-02-10 17:14:33 DEBUG BaseClass:49 - Initializing AndroidDriver
+2026-02-10 17:14:44 DEBUG BaseClass:55 - Setting implicit wait
+2026-02-10 17:14:44 DEBUG BaseClass:58 - AndroidDriver initialized successfully
+2026-02-10 17:14:44 DEBUG BaseClass:73 - ========== Appium Configuration Completed ==========
+2026-02-10 17:14:45 DEBUG ValidateToastMessage:18 - ========== ValidateToastMessageTest Started ==========
+2026-02-10 17:14:45 DEBUG ValidateToastMessage:21 - Initializing HomePage
+2026-02-10 17:14:45 DEBUG ValidateToastMessage:24 - Clicking on 'Let's Shop' button without entering name
+2026-02-10 17:14:49 DEBUG ValidateToastMessage:27 - Fetching toast message
+2026-02-10 17:14:51 DEBUG ValidateToastMessage:29 - Toast message received: Please enter your name
+2026-02-10 17:14:51 DEBUG ValidateToastMessage:34 - Assertion Passed: Correct toast message displayed
+2026-02-10 17:14:51 DEBUG ValidateToastMessage:49 - ========== ValidateToastMessageTest Completed ==========
+2026-02-10 17:14:51 DEBUG BaseClass:78 - ========== Tear Down Started ==========
+2026-02-10 17:14:51 DEBUG BaseClass:82 - Quitting AndroidDriver
+2026-02-10 17:14:53 DEBUG BaseClass:89 - ========== Tear Down Completed ==========
+2026-02-10 17:14:53 DEBUG BaseClass:32 - ========== Appium Configuration Started ==========
+2026-02-10 17:14:53 DEBUG BaseClass:35 - Setting UiAutomator2Options
+2026-02-10 17:14:53 DEBUG BaseClass:38 - Setting systemPort: 8201
+2026-02-10 17:14:53 DEBUG BaseClass:41 - Setting deviceName: emulator-5554
+2026-02-10 17:14:53 DEBUG BaseClass:44 - Setting application path
+2026-02-10 17:14:53 DEBUG BaseClass:49 - Initializing AndroidDriver
+2026-02-10 17:15:04 DEBUG BaseClass:55 - Setting implicit wait
+2026-02-10 17:15:04 DEBUG BaseClass:58 - AndroidDriver initialized successfully
+2026-02-10 17:15:04 DEBUG BaseClass:73 - ========== Appium Configuration Completed ==========
+2026-02-10 17:15:04 DEBUG ShopSelectingCountry:20 - ========== selectCountryTest Started ==========
+2026-02-10 17:15:04 DEBUG ShopSelectingCountry:23 - Initializing HomePage
+2026-02-10 17:15:04 DEBUG ShopSelectingCountry:26 - Clicking on Country dropdown
+2026-02-10 17:15:09 DEBUG ShopSelectingCountry:29 - Scrolling and selecting country: Bahamas
+2026-02-10 17:15:16 DEBUG ShopSelectingCountry:32 - Entering user name
+2026-02-10 17:15:16 DEBUG ShopSelectingCountry:35 - Clicking on 'Let's Shop' button
+2026-02-10 17:15:17 DEBUG ShopSelectingCountry:38 - Initializing ProductPage
+2026-02-10 17:15:17 DEBUG ShopSelectingCountry:41 - Fetching Product Page title
+2026-02-10 17:15:19 DEBUG ShopSelectingCountry:43 - Product Page title received: Products
+2026-02-10 17:15:19 DEBUG ShopSelectingCountry:48 - Assertion Passed: Product page displayed successfully
+2026-02-10 17:15:19 DEBUG ShopSelectingCountry:63 - ========== selectCountryTest Completed ==========
+2026-02-10 17:15:19 DEBUG BaseClass:78 - ========== Tear Down Started ==========
+2026-02-10 17:15:19 DEBUG BaseClass:82 - Quitting AndroidDriver
+2026-02-10 17:15:20 DEBUG BaseClass:89 - ========== Tear Down Completed ==========
+2026-02-10 17:26:31 DEBUG BaseClass:32 - ========== Appium Configuration Started ==========
+2026-02-10 17:26:31 DEBUG BaseClass:35 - Setting UiAutomator2Options
+2026-02-10 17:26:31 DEBUG BaseClass:38 - Setting systemPort: 8201
+2026-02-10 17:26:31 DEBUG BaseClass:41 - Setting deviceName: emulator-5554
+2026-02-10 17:26:31 DEBUG BaseClass:44 - Setting application path
+2026-02-10 17:26:31 DEBUG BaseClass:49 - Initializing AndroidDriver
+2026-02-10 17:26:43 DEBUG BaseClass:55 - Setting implicit wait
+2026-02-10 17:26:43 DEBUG BaseClass:58 - AndroidDriver initialized successfully
+2026-02-10 17:26:43 DEBUG BaseClass:73 - ========== Appium Configuration Completed ==========
+2026-02-10 17:26:43 DEBUG LaunchApp:18 - ========== LaunchApp Test Started ==========
+2026-02-10 17:26:43 DEBUG LaunchApp:21 - Initializing HomePage object
+2026-02-10 17:26:44 DEBUG LaunchApp:24 - Verifying Home Page
+2026-02-10 17:26:47 DEBUG LaunchApp:26 - Home Page verification result: Enter name here
+2026-02-10 17:26:47 DEBUG LaunchApp:31 - Assertion Passed: Home page launched successfully
+2026-02-10 17:26:47 DEBUG LaunchApp:42 - ========== LaunchApp Test Completed ==========
+2026-02-10 17:26:47 DEBUG BaseClass:78 - ========== Tear Down Started ==========
+2026-02-10 17:26:47 DEBUG BaseClass:82 - Quitting AndroidDriver
+2026-02-10 17:26:49 DEBUG BaseClass:89 - ========== Tear Down Completed ==========
+2026-02-10 17:26:49 DEBUG BaseClass:32 - ========== Appium Configuration Started ==========
+2026-02-10 17:26:49 DEBUG BaseClass:35 - Setting UiAutomator2Options
+2026-02-10 17:26:49 DEBUG BaseClass:38 - Setting systemPort: 8201
+2026-02-10 17:26:49 DEBUG BaseClass:41 - Setting deviceName: emulator-5554
+2026-02-10 17:26:49 DEBUG BaseClass:44 - Setting application path
+2026-02-10 17:26:49 DEBUG BaseClass:49 - Initializing AndroidDriver
